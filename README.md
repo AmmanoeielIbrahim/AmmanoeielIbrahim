@@ -111,10 +111,6 @@ I'm a passionate software engineer who builds scalable backend systems and robus
 
 ---
 
-<div align="center">
+![View Count](https://komarev.com/ghpvc/?username=AmmanoeielIbrahim&style=for-the-badge&color=blue)
 
-  **Thanks for visiting my profile! 💜**
-
-  <sub>Let's build something great together.</sub>
-
-</div>
+✨ *“Keep learning, keep building, and keep going.”* 🚀
