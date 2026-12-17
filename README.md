@@ -1,130 +1,185 @@
-# Hi there, I'm Ammanoeiel Ibrahim 👋
-
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com/?lines=.NET+Backend+Software+Engineer;Competitive+Programmer&font=Righteous&center=true&width=550&height=50&color=BD93F9&vCenter=true&size=22" alt="Typing Animation" />
+<!-- Animated Living Identity Banner -->
+<!---->
 
-  **Backend Developer | ASP.NET Core | Competitive Programmer**
+<br/>
 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&random=false&width=750&height=60&lines=Hi!+I'm+ammanoeielibrahim+%F0%9F%91%8B" alt="Typing SVG" />
+</a>
 
-</div>
+<br/>
 
-I'm a passionate software engineer who builds scalable backend systems and robust RESTful APIs. When I'm not writing clean, maintainable code, I solve algorithmic challenges and compete in collegiate programming contests.
-
----
-
-### 🚀 About Me
-
-- 🎓 B.Sc. in Computer Science, **Sohag University** (Class of 2026).
-- 💻 Specializing in **.NET Backend Development** and **RESTful API Design**.
-- 🏆 **Competitive Programmer**: 🧠 Expert @ Codeforces | 🥈 2x ECPC Finalist | 👨‍🏫 Mentor & Problems Setter @ ICPC Sohag.
-- 🏗️ Strong advocate for **Data Structures & Algorithms**, **SOLID Principles**, and **Design Patterns**.
-
----
-
-### 📫 Connect With Me
-
-<div align="center">
-
-  <a href="mailto:ammanoeielibrahim@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-BD93F9?style=for-the-badge&logo=gmail&logoColor=282A36" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/ammanoeiel-ibrahim-b709a7324/">
-    <img src="https://img.shields.io/badge/LinkedIn-8BE9FD?style=for-the-badge&logo=linkedin&logoColor=282A36" alt="LinkedIn" />
-  </a>
-  <a href="https://www.facebook.com/emanual.abrahim">
-    <img src="https://img.shields.io/badge/Facebook-6272A4?style=for-the-badge&logo=facebook&logoColor=F8F8F2" alt="Facebook" />
-  </a>
-  <a href="https://wa.me/201203867609">
-    <img src="https://img.shields.io/badge/WhatsApp-50FA7B?style=for-the-badge&logo=whatsapp&logoColor=282A36" alt="WhatsApp" />
-  </a>
-  <a href="https://t.me/ManualIbrahim">
-    <img src="https://img.shields.io/badge/Telegram-8BE9FD?style=for-the-badge&logo=telegram&logoColor=282A36" alt="Telegram" />
-  </a>
+<img src="https://komarev.com/ghpvc/?username=ammanoeielibrahim&label=PLAYER+VIEWS&color=00FF41&style=for-the-badge&labelColor=0D1117" alt="views"/>
+<img src="https://img.shields.io/github/followers/ammanoeielibrahim?label=ALLIES&style=for-the-badge&color=00F0FF&labelColor=0D1117&logo=github" alt="followers"/>
+<img src="https://img.shields.io/github/stars/ammanoeielibrahim?label=LOOT&style=for-the-badge&color=FF00E5&labelColor=0D1117&logo=github" alt="stars"/>
 
 </div>
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## 🐱 About Me
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,visualstudio,vscode&theme=dark" alt="Tech Stack" />          
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg"width="48"height="48"alt="SQL Server"/>
-  <img src="https://skillicons.dev/icons?i=redis,git,github,postman&theme=dark" alt="Tech Stack" />          
-          
-</div>
 
-
----
-
-### 📈 GitHub Stats & Contributions
-
-<div align="center">
-  
-  <img height="165" src="https://streak-stats.demolab.com?user=AmmanoeielIbrahim&theme=dracula&hide_border=true" alt="GitHub Streak" />
-  <br/>
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AmmanoeielIbrahim&layout=compact&theme=dracula&hide_border=true" alt="Top Languages" />
-  <br/>
+<!---->
 
 </div>
 
----
-
-### 🏆 GitHub Achievements
+## ⚔️ `> cat inventory.txt` — Skill Tree
 
 <div align="center">
 
-  <img src="https://trophy.ryglcloud.net/?username=AmmanoeielIbrahim&theme=dracula&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+**🧠 Languages**
 
-</div>
+<img src="https://skillicons.dev/icons?i=py,c,java,js,html,css,r&theme=dark" />
 
----
+**🌐 Frameworks & Libraries**
 
-### 🏆 Competitive Programming
+<img src="https://skillicons.dev/icons?i=react,flask,django,nodejs,tailwind,bootstrap&theme=dark" />
 
-<div align="center">
+<em>✏️ The tools you reach for, in a sentence.</em>
 
-  <a href="https://codeforces.com/profile/ManuelIbrahim">
-    <img src="https://img.shields.io/badge/Codeforces-BD93F9?style=for-the-badge&logo=codeforces&logoColor=282A36" alt="Codeforces" />
-  </a>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 
-  <a href="https://leetcode.com/Manual_Ibrahim/">
-    <img src="https://img.shields.io/badge/LeetCode-FFB86C?style=for-the-badge&logo=leetcode&logoColor=282A36" alt="LeetCode" />
-  </a>
+**🗄️ Databases & DevOps**
 
-  <a href="https://atcoder.jp/users/Manual">
-    <img src="https://img.shields.io/badge/AtCoder-6272A4?style=for-the-badge&logo=atcoder&logoColor=F8F8F2" alt="AtCoder" />
-  </a>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,linux,docker,vscode&theme=dark" />
 
-  <br/><br/>
+**🧩 DSA & Problem Solving**
 
-  <table border="0">
-  <tr>
-    <td align="center" valign="middle">
-      <a href="https://leetcode.com/Manual_Ibrahim/">
-        <img
-          width="550"
-          src="https://leetcard.jacoblin.cool/Manual_Ibrahim?theme=dark&font=Fira%20Code&border=0&bg=0d1117"
-          alt="LeetCode Stats"
-        />
-      </a>
-    </td>
-    <td align="center" valign="middle">
-      <a href="https://codeforces.com/profile/ManuelIbrahim">
-        <img
-          width="420"
-          src="https://codeforces-readme-stats.vercel.app/api/card?username=ManuelIbrahim&theme=dracula&hide_border=true&bg_color=0d1117"
-          alt="Codeforces Stats"
-        />
-      </a>
-    </td>
-  </tr>
-</table>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+<img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" />
+<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
+<img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
+
 </div>
 
 ---
 
-![View Count](https://komarev.com/ghpvc/?username=AmmanoeielIbrahim&style=for-the-badge&color=blue)
+## 📊 `> ./stats --player=ammanoeielibrahim`
 
-✨ *“Keep learning, keep building, and keep going.”* 🚀
+<div align="center">
+
+<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ammanoeielibrahim&show_icons=true&hide_border=false&bg_color=0D1117&title_color=00FF41&icon_color=00F0FF&text_color=C9D1D9&border_color=00FF41&ring_color=FF00E5&include_all_commits=true&count_private=true&custom_title=%F0%9F%8E%AE%20PLAYER%20STATS" />
+<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ammanoeielibrahim&layout=compact&hide_border=false&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&border_color=00F0FF&langs_count=8&custom_title=%E2%9A%94%EF%B8%8F%20WEAPON%20MASTERY" />
+
+<img src="https://streak-stats.demolab.com?user=ammanoeielibrahim&theme=dark&background=0D1117&border=00FF41&ring=FF00E5&fire=FF00E5&currStreakNum=00FF41&sideNums=00F0FF&currStreakLabel=00F0FF&sideLabels=C9D1D9&dates=8B949E&stroke=00FF41" />
+
+</div>
+
+---
+
+## 🏆 `> unlock --achievements`
+
+<div align="center">
+
+<img src="https://github-trophies.vercel.app/?username=ammanoeielibrahim&theme=matrix&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
+
+</div>
+
+---
+
+## 📈 `> tail -f /var/log/commits.log`
+
+<div align="center">
+
+<!---->
+
+</div>
+
+---
+
+## 🐍 `> ./snake.exe --eat=contributions`
+
+<div align="center">
+
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ammanoeielibrahim"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=ammanoeielibrahim&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ammanoeielibrahim&theme=github-dark&mode=dark" />
+  <img alt="snake eating contributions" src="https://www.gitskins.com/api/section/heatmap?username=ammanoeielibrahim&theme=github-dark&mode=dark" />
+</picture></a>
+
+</div>
+
+---
+
+## 🎯 `> cat current_quests.log`
+
+```diff
++ [ACTIVE]    🚀 Building: Data Science & ML Projects
++ [ACTIVE]    📚 Learning: AI/ML, Deep Learning, React
++ [ACTIVE]    💻 Grinding: DSA & Competitive Programming
+! [PENDING]   📊 Goal: Publish research in Data Science
+! [PENDING]   🌐 Shipping: Full-stack data-driven web apps
+- [LOCKED]    👑 Boss Fight: Land a dream role in Data Science / AI
+```
+
+<div align="center">
+
+| 🕹️ Stat | ▰▰▰▰▰▰▰▰▱▱ | Level |
+|:--|:--|:--|
+| 🐍 Python | `████████░░` | **80%** |
+| 📊 Data Science | `███████░░░` | **70%** |
+| 🧠 AI / ML | `██████░░░░` | **60%** |
+| ⚛️ React | `██████░░░░` | **60%** |
+| 🏗️ DSA | `███████░░░` | **70%** |
+| ☕ Caffeine | `██████████` | **MAX** |
+
+</div>
+
+---
+
+## 🎧 `> now_playing --mode=focus`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/♪_Lo--Fi_/_Synthwave_/_Focus_Beats-0D1117?style=for-the-badge&logo=spotify&logoColor=00FF41&labelColor=0D1117&color=00FF41" />
+
+</div>
+
+---
+
+## 📡 `> ping --connect`
+
+<div align="center">
+
+<a href="https://github.com/ammanoeielibrahim"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF&color=00F0FF" /></a>
+<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF41&color=00FF41" /></a>
+<a href="https://www.linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&color=0A66C2" /></a>
+<a href="https://www.instagram.com/not_avi_20/"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F&color=E4405F" /></a>
+
+<br/><br/>
+
+```bash
+$ echo "There is no spoon. Only data." | lolcat
+$ python3 -c "print('Hello, World! 🧠')"
+$ exit 0   # GAME OVER? Nah — INSERT COIN TO CONTINUE 🪙
+```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=140&section=footer&text=INSERT%20COIN%20TO%20CONTINUE&fontSize=26&fontColor=00FF41&animation=twinkling&fontAlignY=68" width="100%"/>
+
+</div>
+
+<!-- badge-auto: badge-pr-1 pr1 -->
+
+<p align="center"><sub>Manuel · <a href="https://www.gitskins.com/readme-generator?template=community-night-shift-zckz">Night Shift</a> template by <a href="https://www.gitskins.com/creators/Avijit010325">@Avijit010325</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ammanoeielibrahim">GitSkins</a></sub></p>
+
+<!-- gitskins:architecture -->
+### How [monqiz](https://github.com/DevHustlers-Community/monqiz) works
+
+The repository contains only a README with no content and no source files, so the product and its architecture cannot be identified.
+
+<a href="https://github.com/DevHustlers-Community/monqiz"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/repo-diagram/image?owner=DevHustlers-Community&amp;repo=monqiz&amp;theme=dark&amp;v=1797533040003">
+  <img alt="Architecture diagram of DevHustlers-Community/monqiz" src="https://www.gitskins.com/api/repo-diagram/image?owner=DevHustlers-Community&amp;repo=monqiz&amp;theme=light&amp;v=1797533040003">
+</picture></a>
+
+<sub>Drawn from the code by <a href="https://www.gitskins.com">GitSkins</a></sub>
+<!-- /gitskins:architecture -->
