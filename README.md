@@ -59,7 +59,6 @@ I build backend systems and RESTful APIs with ASP.NET Core, with a focus on clea
 
 ![C#](https://img.shields.io/badge/C%23-BD93F9?style=for-the-badge)
 ![C++](https://img.shields.io/badge/C%2B%2B-BD93F9?style=for-the-badge)
-![C](https://img.shields.io/badge/C-BD93F9?style=for-the-badge)
 
 **Backend**
 
