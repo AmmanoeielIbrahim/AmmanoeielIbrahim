@@ -1,7 +1,7 @@
 # Hi there, I'm Ammanoeiel Ibrahim 👋
 <div align="center">
   
-**Software Engineer | Competitive Programmer | .NET Backend**
+**Backend Software Engineer | Competitive Programmer | .NET Backend**
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-8BE9FD?style=for-the-badge&logo=linkedin&logoColor=282A36)](https://www.linkedin.com/in/ammanoeiel-ibrahim-b709a7324/)
   [![Gmail](https://img.shields.io/badge/Gmail-BD93F9?style=for-the-badge&logo=gmail&logoColor=282A36)](mailto:ammanoeielibrahim@gmail.com)
