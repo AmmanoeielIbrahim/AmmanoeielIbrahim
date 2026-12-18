@@ -15,7 +15,7 @@
 I build backend systems and RESTful APIs with ASP.NET Core, with a focus on clean code, SOLID principles and design patterns.
 - 🎓 B.Sc. in Computer Science, **Sohag University** (Class of 2026)
 - 🏆 **Competitive Programming:** 🧩 4K+ problems solved | 🏅 2x ECPC Finalist
-- - 👨‍🏫 Mentor and Problem Setter @ ICPC Sohag
+- 👨‍🏫 Mentor and Problem Setter @ ICPC Sohag
 - 💼 Open to junior .NET backend roles
   
 ---
